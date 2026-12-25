@@ -85,6 +85,7 @@
 - [Bike-sharing World Map](https://bikesharingworldmap.com) - A map of the world's bikeshare services.
 - [Calisthenicslivemap](https://calisthenicslivemap.com/map) - Outdoor calisthenics and street workout spots worldwide, with the equipment listed per location.
 - [Slopie](https://slopie.app/map) - 3D map of more than 4,000 ski resorts with every piste and lift on the terrain.
+- [Biking Network](https://biking.network/gpx/) - Cycling map with a route planner, a layer of popular bike roads and a 3D flight along the route.
 
 ## Facilities
 
